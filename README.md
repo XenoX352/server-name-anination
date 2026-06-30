@@ -42,8 +42,14 @@ Perfect for:
 
 ## <i class="bi bi-play-circle"></i> Preview
 
-![Logo Animation Preview](preview.gif)  
+Here’s a preview of the animation in action:
+
+![Logo Animation Preview](preview.gif)
+
 *The text slides in, stays for a few seconds, then slides out. The cycle repeats with the next message.*
+
+> **Note**: To add your own preview, replace `preview.gif` in the repository root with an actual GIF recording of the animation.  
+> You can create one using tools like [ScreenToGif](https://www.screentogif.com/) or [LICEcap](https://www.cockos.com/licecap/).
 
 ---
 
@@ -70,3 +76,17 @@ Perfect for:
 
 1. Download the easing functions plugin and add it to your `plugins` folder.
 2. In your server configuration (`server.cfg`), make sure the plugin is loaded:
+3. Compile the script with Pawno or the compiler included in your server package.
+4. Place the compiled `.amx` in your `filterscripts` (or `gamemodes`) folder and load it accordingly.
+
+---
+
+## <i class="bi bi-gear"></i> Configuration
+
+Inside the script, you can adjust:
+```pawn
+#define ANIM_MESSAGES     5           // Number of messages
+#define ANIM_INTERVAL     6000        // Time between message changes (ms)
+#define ANIM_SPEED        1200        // Slide duration (ms)
+#define ANIM_TEXTDRAW_X   550.0       // X position (right edge)
+#define ANIM_TEXTDRAW_Y   20.0        // Y position
